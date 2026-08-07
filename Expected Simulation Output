@@ -1,0 +1,6 @@
+Time=0    Input=0001 Output=00
+Time=10   Input=0010 Output=01
+Time=20   Input=0100 Output=10
+Time=30   Input=1000 Output=11
+Time=40   Input=0000 Output=00
+Time=50   Input=1111 Output=00
